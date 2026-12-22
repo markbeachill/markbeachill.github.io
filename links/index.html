@@ -42,8 +42,8 @@ body[data-spb-skin="classic"]{margin:0;padding:0;background:#ffffff;color:#33333
     <div class="spb-menu-title">MB Links</div>
     <form class="spb-searchbar-form" method="get" action="https://www.google.co.uk/search">
       <input type="text" name="q" placeholder="Search…" aria-label="Search the web" autofocus>
-      <label><input type="radio" name="searchtype" value="web" checked> Web</label>
-      <label><input type="radio" name="searchtype" value="wiki"> Wikipedia</label>
+      <label><input type="radio" name="searchtype" value="0" data-spb-url="https://www.google.co.uk/search?q=%s" checked> Google</label>
+      <label><input type="radio" name="searchtype" value="1" data-spb-url="https://en.wikipedia.org/w/index.php?search=%s"> Wikipedia</label>
       <button type="submit">Search</button>
     </form>
   </div>
@@ -87,7 +87,7 @@ body[data-spb-skin="classic"]{margin:0;padding:0;background:#ffffff;color:#33333
       Telegraph
     </a>
 
-    <a class="spb-btn spb-blue-btn" href="http://www.thetimes.co.uk/tto/news/" target="_blank" rel="noopener noreferrer">
+    <a class="spb-btn spb-blue-btn" href="https://www.thetimes.com/" target="_blank" rel="noopener noreferrer">
       Times
     </a>
 
@@ -231,28 +231,8 @@ body[data-spb-skin="classic"]{margin:0;padding:0;background:#ffffff;color:#33333
       Dearne Valley History
     </a>
 
-    <a class="spb-btn spb-blue-btn" href="https://chequeredhistory.com" target="_blank" rel="noopener noreferrer">
-      Chequered History
-    </a>
-
-    <a class="spb-btn spb-blue-btn" href="https://clubparakeet.com" target="_blank" rel="noopener noreferrer">
-      Club Parakeet
-    </a>
-
     <a class="spb-btn spb-blue-btn" href="https://idblast.co.uk" target="_blank" rel="noopener noreferrer">
       ID Blast
-    </a>
-
-    <a class="spb-btn spb-blue-btn" href="https://map.chequeredhistory.com" target="_blank" rel="noopener noreferrer">
-      map.chequered
-    </a>
-
-    <a class="spb-btn spb-blue-btn" href="https://worldofthenews.com" target="_blank" rel="noopener noreferrer">
-      World of the News
-    </a>
-
-    <a class="spb-btn spb-blue-btn" href="https://londoneastresearch.org" target="_blank" rel="noopener noreferrer">
-      London East Research
     </a>
 </div>
   </div>
@@ -263,7 +243,7 @@ body[data-spb-skin="classic"]{margin:0;padding:0;background:#ffffff;color:#33333
   "format": "personal-start-page-creator-v1",
   "title": "MB Links",
   "description": "Embedded menu config for reloading this exported start page in the Start Page Builder.",
-  "filename": "index.html",
+  "filename": "menu_home.html",
   "columns": 5,
   "colours": "primary",
   "showTitle": true,
@@ -328,7 +308,7 @@ body[data-spb-skin="classic"]{margin:0;padding:0;background:#ffffff;color:#33333
         },
         {
           "label": "Times",
-          "url": "http://www.thetimes.co.uk/tto/news/",
+          "url": "https://www.thetimes.com/",
           "colour": "blue",
           "included": true
         },
@@ -553,38 +533,8 @@ body[data-spb-skin="classic"]{margin:0;padding:0;background:#ffffff;color:#33333
           "included": true
         },
         {
-          "label": "Chequered History",
-          "url": "https://chequeredhistory.com",
-          "colour": "blue",
-          "included": true
-        },
-        {
-          "label": "Club Parakeet",
-          "url": "https://clubparakeet.com",
-          "colour": "blue",
-          "included": true
-        },
-        {
           "label": "ID Blast",
           "url": "https://idblast.co.uk",
-          "colour": "blue",
-          "included": true
-        },
-        {
-          "label": "map.chequered",
-          "url": "https://map.chequeredhistory.com",
-          "colour": "blue",
-          "included": true
-        },
-        {
-          "label": "World of the News",
-          "url": "https://worldofthenews.com",
-          "colour": "blue",
-          "included": true
-        },
-        {
-          "label": "London East Research",
-          "url": "https://londoneastresearch.org",
           "colour": "blue",
           "included": true
         }
@@ -595,17 +545,30 @@ body[data-spb-skin="classic"]{margin:0;padding:0;background:#ffffff;color:#33333
 </script>
 <script>
   (function attachClassicMenuBehaviour(root=document, options = {}){
-  // Search form: submit a normal Google search, or append a Wikipedia site filter.
+  // Search form: send the words to the chosen engine. Each engine URL holds %s
+  // where the encoded words go; with no words, open the engine's home page.
   const form = root.querySelector(".spb-searchbar-form, .searchbar-form");
   if(form){
-    form.addEventListener("submit", function(){
+    form.addEventListener("submit", function(ev){
       const type = form.querySelector('input[name="searchtype"]:checked');
-      const q = form.querySelector('input[name="q"]');
+      const q = form.querySelector('input[type="text"]');
+      const url = (type && type.getAttribute("data-spb-url")) || form.getAttribute("data-spb-url");
+      if(url){
+        ev.preventDefault();
+        const words = q ? q.value.trim() : "";
+        let target;
+        try{ target = words ? url.split("%s").join(encodeURIComponent(words)) : new URL(url.split("%s").join("")).origin + "/"; }
+        catch(err){ return; }
+        if(form.target === "_blank") window.open(target, "_blank", "noopener");
+        else window.location.href = target;
+        return;
+      }
+      // Pages made before the search engine chooser: Web or Wikipedia via Google.
       if(type && type.value === "wiki" && q){ q.value = q.value + " site:wikipedia.org"; }
     });
 
     // Exported pages autofocus the search box. Builder preview disables this.
-    const q = form.querySelector('input[name="q"]');
+    const q = form.querySelector('input[type="text"]');
     if(options.focusSearch !== false && q && q.hasAttribute("autofocus")){
       try{ q.focus(); }catch(err){}
     }

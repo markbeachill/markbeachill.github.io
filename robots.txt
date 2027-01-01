@@ -9,3 +9,14 @@ Sitemap: https://markbeachill.github.io/site-learn/sitemap.xml
 Sitemap: https://markbeachill.github.io/site-proof-reading/sitemap.xml
 Sitemap: https://markbeachill.github.io/site-showmewhatson/sitemap.xml
 Sitemap: https://markbeachill.github.io/site-staycationlondon/sitemap.xml
+Sitemap: https://markbeachill.github.io/tutorprompts/sitemap.xml
+Sitemap: https://markbeachill.github.io/start-page-builder/sitemap.xml
+Sitemap: https://markbeachill.github.io/reflectivewriter/sitemap.xml
+Sitemap: https://markbeachill.github.io/sports-reporter-tools/sitemap.xml
+Sitemap: https://markbeachill.github.io/writing-doctor/sitemap.xml
+Sitemap: https://markbeachill.github.io/ai-chat-to-html/sitemap.xml
+Sitemap: https://markbeachill.github.io/make-markdown-library/sitemap.xml
+Sitemap: https://markbeachill.github.io/markdown-mentor/sitemap.xml
+Sitemap: https://markbeachill.github.io/stylesweep/sitemap.xml
+Sitemap: https://markbeachill.github.io/supersearch-builder/sitemap.xml
+Sitemap: https://markbeachill.github.io/wordpress-link-preview-plugin/sitemap.xml

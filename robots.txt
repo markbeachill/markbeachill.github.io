@@ -1,0 +1,11 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://markbeachill.github.io/sitemap.xml
+Sitemap: https://markbeachill.github.io/chordmusic/sitemap.xml
+Sitemap: https://markbeachill.github.io/chordmusic-songs/sitemap.xml
+Sitemap: https://markbeachill.github.io/ukemusic/sitemap.xml
+Sitemap: https://markbeachill.github.io/site-learn/sitemap.xml
+Sitemap: https://markbeachill.github.io/site-proof-reading/sitemap.xml
+Sitemap: https://markbeachill.github.io/site-showmewhatson/sitemap.xml
+Sitemap: https://markbeachill.github.io/site-staycationlondon/sitemap.xml

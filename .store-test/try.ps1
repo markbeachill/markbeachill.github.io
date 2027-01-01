@@ -1,17 +1,17 @@
 # Signs the package with a throwaway certificate, installs it, opens it, takes a picture and removes it.
 param([string]$Package,[string]$Publisher,[string]$Process)
 $ErrorActionPreference='Stop'
-$kit=(Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin\10.*\x64\signtool.exe" | Select-Object -Last 1).FullName
+$kit=(Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin\10.*\x64\signtool.exe" | Select-Object -Last 1).FullName; Import-Module Appx -UseWindowsPowerShell -WarningAction SilentlyContinue
 $cert=New-SelfSignedCertificate -Type Custom -Subject $Publisher -KeyUsage DigitalSignature -CertStoreLocation Cert:\CurrentUser\My -TextExtension '2.5.29.37={text}1.3.6.1.5.5.7.3.3','2.5.29.19={text}'
-Export-Certificate $cert -FilePath t.cer | Out-Null
-Import-Certificate t.cer -CertStoreLocation Cert:\LocalMachine\TrustedPeople | Out-Null
-Import-Certificate t.cer -CertStoreLocation Cert:\LocalMachine\Root | Out-Null
+Export-Certificate -Cert $cert -FilePath t.cer | Out-Null
+Import-Certificate -FilePath t.cer -CertStoreLocation Cert:\LocalMachine\TrustedPeople | Out-Null
+Import-Certificate -FilePath t.cer -CertStoreLocation Cert:\LocalMachine\Root | Out-Null
 $appcert="${env:ProgramFiles(x86)}\Windows Kits\10\App Certification Kit\appcert.exe"
 & $kit sign /fd SHA256 /sha1 $cert.Thumbprint $Package
 if($LASTEXITCODE){throw 'sign'}
 Add-AppxPackage $Package
-$p=Get-AppxPackage Test.StoreCheck; $p | Format-List Name,Version,Publisher,PackageFamilyName,Status
-$id=(Get-AppxPackageManifest $p).Package.Applications.Application.Id
+$p=Get-AppxPackage Test.StoreCheck; $p | Format-List Name,Version,PackageFamilyName,Status
+$id=([xml](Get-Content (Join-Path $p.InstallLocation AppxManifest.xml))).Package.Applications.Application.Id
 Start-Process "shell:AppsFolder\$($p.PackageFamilyName)!$id"
 Start-Sleep 20
 $run=Get-Process $Process -ErrorAction SilentlyContinue

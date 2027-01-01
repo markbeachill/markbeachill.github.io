@@ -1,339 +1,164 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <title>gitpages</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-
-:root{--spb-columns:3;--spb-c-blue:#4d90fe;--spb-c-green:#35aa47;--spb-c-orange:#d84a38;--spb-c-purple:#852b99;--spb-c-red:#bd121d;}
-body[data-spb-skin="classic"]{margin:0;padding:0;background:#ffffff;color:#333333;}
-.spb-start-page{font-family:Arial,Helvetica,sans-serif;background:#ffffff;color:#333333;}
-.spb-searchbar-wrapper{background:#f1f1f1;padding:12px 15px;border-bottom:1px solid #ddd;}
-.spb-searchbar-inner{width:84%;max-width:96em;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;}
-.spb-menu-title{font-family:"Segoe UI",Helvetica,Arial,sans-serif;font-size:20px;line-height:1.2;font-weight:700;color:#333333;white-space:nowrap;}
-.spb-searchbar-form{flex:1 1 520px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;min-width:260px;}
-.spb-searchbar-form input[type="text"]{flex:1 1 320px;padding:8px 10px;border:1px solid #ccc;border-radius:2px;font-size:15px;min-width:0;}
-.spb-searchbar-form input[type="text"]:focus{outline:2px solid var(--spb-c-blue);outline-offset:0;border-color:var(--spb-c-blue);}
-.spb-searchbar-form button{padding:8px 16px;border-radius:2px;border:1px solid var(--spb-c-blue);background:var(--spb-c-blue);color:#fff;cursor:pointer;font-size:14px;font-weight:700;}
-.spb-searchbar-form button:hover{filter:brightness(.92);}
-.spb-searchbar-form label{display:inline-flex;align-items:center;gap:4px;font-size:13px;}
-.spb-page-headline{padding:12px 15px 0 15px;font-size:20px;font-weight:bold;text-align:center;}
-.spb-maincontent{clear:both;width:84%;font-size:.8125em;max-width:96em;margin:0 auto;padding:1em 0;color:#333333;line-height:1.5em;position:relative;}
-.spb-section{clear:both;padding:0;margin:0;}
-.spb-group{display:flex;flex-wrap:wrap;gap:0 2%;}
-.spb-col{box-sizing:border-box;flex:0 0 calc((100% - (var(--spb-columns) - 1)*2%)/var(--spb-columns));max-width:calc((100% - (var(--spb-columns) - 1)*2%)/var(--spb-columns));margin:1% 0;}
-@media only screen and (max-width:767px){.spb-col{flex:1 1 100%;max-width:100%;margin:1% 0;}.spb-searchbar-inner,.spb-maincontent{width:100%;padding-left:0;padding-right:0;}.spb-searchbar-inner{display:block;}.spb-menu-title{white-space:normal;margin-bottom:8px;}.spb-maincontent{padding:1em 12px;width:auto;}}
-.spb-btn{box-sizing:border-box;text-align:left;display:block;width:100%;color:#333;position:relative;overflow:hidden;margin:8px 0 0;padding:10px 14px;cursor:pointer;outline:0;border-style:none none none solid;border-width:0 0 0 3px;background:#eee;z-index:1;font-family:"Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:18px;text-shadow:#fff 0 1px 0;text-decoration:none;white-space:nowrap;text-overflow:ellipsis;font-weight:600;}
-.spb-btn:hover{background-color:#aaa;color:#000;}
-.spb-btn[hidden]{display:none;}
-.spb-blue-btn{border-left-color:var(--spb-c-blue);}.spb-green-btn{border-left-color:var(--spb-c-green);}.spb-orange-btn{border-left-color:var(--spb-c-orange);}.spb-purple-btn{border-left-color:var(--spb-c-purple);}.spb-red-btn{border-left-color:var(--spb-c-red);}
-.spb-hdr{box-sizing:border-box;text-align:left;display:block;width:100%;color:#fff;position:relative;overflow:hidden;margin:8px 0 0;padding:10px 14px;cursor:pointer;outline:0;border:0;z-index:1;font-family:"Segoe UI",Helvetica,Arial,sans-serif;font-size:14px;line-height:14px;text-decoration:none;white-space:nowrap;text-overflow:ellipsis;font-weight:700;appearance:none;-webkit-appearance:none;}
-.spb-hdr:focus{outline:2px solid #111;outline-offset:2px;}
-.spb-blue-hdr{background-color:var(--spb-c-blue);}.spb-green-hdr{background-color:var(--spb-c-green);}.spb-orange-hdr{background-color:var(--spb-c-orange);}.spb-purple-hdr{background-color:var(--spb-c-purple);}.spb-red-hdr{background-color:var(--spb-c-red);}
-.spb-hdr-para{margin:0;line-height:160%;}
-
-  </style>
-</head>
-<body data-spb-skin="classic" data-spb-columns="3" data-spb-colours="primary" data-spb-show-title="true">
-<div class="spb-start-page" data-spb-menu-root="true">
-<div class="spb-searchbar-wrapper">
-  <div class="spb-searchbar-inner">
-    <div class="spb-menu-title">gitpages</div>
-    <form class="spb-searchbar-form" method="get" action="https://www.google.co.uk/search">
-      <input type="text" name="q" placeholder="Search…" aria-label="Search the web" autofocus>
-      <label><input type="radio" name="searchtype" value="web" checked> Web</label>
-      <label><input type="radio" name="searchtype" value="wiki"> Wikipedia</label>
-      <button type="submit">Search</button>
-    </form>
-  </div>
-</div>
-<div class="spb-maincontent">
-  <div class="spb-section spb-group">
-<div class="spb-col">
-    <p class="spb-hdr-para">
-      <button type="button" class="spb-hdr spb-blue-hdr" data-spb-section-header="true" aria-expanded="true">My Links</button>
-    </p>
-
-    <a class="spb-btn spb-blue-btn" href="https://markbeachill.github.io/links/" target="_blank" rel="noopener noreferrer">
-      Links (MB)
-    </a>
-
-    <a class="spb-btn spb-blue-btn" href="https://markbeachill.github.io/ai/" target="_blank" rel="noopener noreferrer">
-      Links (AI)
-    </a>
-
-    <p class="spb-hdr-para">
-      <button type="button" class="spb-hdr spb-red-hdr" data-spb-section-header="true" aria-expanded="true">Notepad</button>
-    </p>
-
-    <a class="spb-btn spb-red-btn" href="https://onlinenotepad.org/app" target="_blank" rel="noopener noreferrer">
-      Browser notepad
-    </a>
-
-    <p class="spb-hdr-para">
-      <button type="button" class="spb-hdr spb-green-hdr" data-spb-section-header="true" aria-expanded="true">GH sites</button>
-    </p>
-
-    <a class="spb-btn spb-green-btn" href="https://markbeachill.github.io/site-learn/" target="_blank" rel="noopener noreferrer">
-      CH Learn
-    </a>
-
-    <a class="spb-btn spb-purple-btn" href="https://github.com/markbeachill/" target="_blank" rel="noopener noreferrer">
-      Github
-    </a>
-</div><div class="spb-col">
-    <p class="spb-hdr-para">
-      <button type="button" class="spb-hdr spb-orange-hdr" data-spb-section-header="true" aria-expanded="true">Search</button>
-    </p>
-
-    <a class="spb-btn spb-orange-btn" href="https://markbeachill.github.io/supersearch/" target="_blank" rel="noopener noreferrer">
-      UEL Supersearch
-    </a>
-
-    <p class="spb-hdr-para">
-      <button type="button" class="spb-hdr spb-purple-hdr" data-spb-section-header="true" aria-expanded="true">AI Prompt Libraries</button>
-    </p>
-
-    <a class="spb-btn spb-green-btn" href="https://markbeachill.github.io/tutorprompts/" target="_blank" rel="noopener noreferrer">
-      AI Tutor Prompts
-    </a>
-
-    <a class="spb-btn spb-green-btn" href="https://markbeachill.github.io/reflectivewriter/" target="_blank" rel="noopener noreferrer">
-      Reflective Reports
-    </a>
-
-    <a class="spb-btn spb-green-btn" href="https://markbeachill.github.io/sports-reporter-tools/" target="_blank" rel="noopener noreferrer">
-      Sports Reporter Tools
-    </a>
-</div><div class="spb-col">
-    <p class="spb-hdr-para">
-      <button type="button" class="spb-hdr spb-blue-hdr" data-spb-section-header="true" aria-expanded="true">Github projects</button>
-    </p>
-
-    <a class="spb-btn spb-blue-btn" href="https://markbeachill.github.io/ai-chat-to-html/" target="_blank" rel="noopener noreferrer">
-      AI Chat to html
-    </a>
-
-    <a class="spb-btn spb-blue-btn" href="https://markbeachill.github.io/make-markdown-library/" target="_blank" rel="noopener noreferrer">
-      Make Markdown Library
-    </a>
-
-    <a class="spb-btn spb-blue-btn" href="https://markbeachill.github.io/start-page-builder/" target="_blank" rel="noopener noreferrer">
-      Start Page Builder
-    </a>
-
-    <a class="spb-btn spb-blue-btn" href="https://markbeachill.github.io/stylesweep/" target="_blank" rel="noopener noreferrer">
-      Style Sweep
-    </a>
-
-    <a class="spb-btn spb-blue-btn" href="https://markbeachill.github.io/supersearch-builder/" target="_blank" rel="noopener noreferrer">
-      Super Search Builder
-    </a>
-</div>
-  </div>
-</div>
-</div>
-<script type="application/json" id="spb-menu-config">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mark Beachill: free tools for music, writing and Word</title>
+<meta name="description" content="Free tools by Mark Beachill: ChordMusic for ukulele and guitar chord sheets, the AI Personal Tutor Toolkit for student writing, and StyleSweep for messy Word documents.">
+<link rel="canonical" href="https://markbeachill.github.io/">
+<meta name="google-site-verification" content="paZbd2J5Z9wIIl70C9H2t2_ucxYog1PBxstF1Z0BeBI">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mark Beachill">
+<meta property="og:url" content="https://markbeachill.github.io/">
+<meta property="og:title" content="Mark Beachill: free tools for music, writing and Word">
+<meta property="og:description" content="Play from chord sheets, get AI tutoring on your own writing, and clean up messy Word documents.">
+<meta property="og:image" content="https://markbeachill.github.io/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mark Beachill: free tools for music, writing and Word, with a screenshot of ChordMusic">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
 {
-  "format": "personal-start-page-creator-v1",
-  "title": "gitpages",
-  "description": "Embedded menu config for reloading this exported start page in the Start Page Builder.",
-  "filename": "index.html",
-  "columns": 3,
-  "colours": "primary",
-  "showTitle": true,
-  "sections": [
-    {
-      "name": "My Links",
-      "colour": "blue",
-      "included": true,
-      "column": 1,
-      "links": [
-        {
-          "label": "Links (MB)",
-          "url": "https://markbeachill.github.io/links/",
-          "colour": "blue",
-          "included": true
-        },
-        {
-          "label": "Links (AI)",
-          "url": "https://markbeachill.github.io/ai/",
-          "colour": "blue",
-          "included": true
-        }
-      ]
-    },
-    {
-      "name": "Notepad",
-      "colour": "red",
-      "included": true,
-      "column": 1,
-      "links": [
-        {
-          "label": "Browser notepad",
-          "url": "https://onlinenotepad.org/app",
-          "colour": "red",
-          "included": true
-        }
-      ]
-    },
-    {
-      "name": "GH sites",
-      "colour": "green",
-      "included": true,
-      "column": 1,
-      "links": [
-        {
-          "label": "CH Learn",
-          "url": "https://markbeachill.github.io/site-learn/",
-          "colour": "green",
-          "included": true
-        },
-        {
-          "label": "Github",
-          "url": "https://github.com/markbeachill/",
-          "colour": "purple",
-          "included": true
-        }
-      ]
-    },
-    {
-      "name": "Search",
-      "colour": "orange",
-      "included": true,
-      "column": 2,
-      "links": [
-        {
-          "label": "UEL Supersearch",
-          "url": "https://markbeachill.github.io/supersearch/",
-          "colour": "orange",
-          "included": true
-        }
-      ]
-    },
-    {
-      "name": "AI Prompt Libraries",
-      "colour": "purple",
-      "included": true,
-      "column": 2,
-      "links": [
-        {
-          "label": "AI Tutor Prompts",
-          "url": "https://markbeachill.github.io/tutorprompts/",
-          "colour": "green",
-          "included": true
-        },
-        {
-          "label": "Reflective Reports",
-          "url": "https://markbeachill.github.io/reflectivewriter/",
-          "colour": "green",
-          "included": true
-        },
-        {
-          "label": "Sports Reporter Tools",
-          "url": "https://markbeachill.github.io/sports-reporter-tools/",
-          "colour": "green",
-          "included": true
-        }
-      ]
-    },
-    {
-      "name": "Github projects",
-      "colour": "blue",
-      "included": true,
-      "column": 3,
-      "links": [
-        {
-          "label": "AI Chat to html",
-          "url": "https://markbeachill.github.io/ai-chat-to-html/",
-          "colour": "blue",
-          "included": true
-        },
-        {
-          "label": "Make Markdown Library",
-          "url": "https://markbeachill.github.io/make-markdown-library/",
-          "colour": "blue",
-          "included": true
-        },
-        {
-          "label": "Start Page Builder",
-          "url": "https://markbeachill.github.io/start-page-builder/",
-          "colour": "blue",
-          "included": true
-        },
-        {
-          "label": "Style Sweep",
-          "url": "https://markbeachill.github.io/stylesweep/",
-          "colour": "blue",
-          "included": true
-        },
-        {
-          "label": "Super Search Builder",
-          "url": "https://markbeachill.github.io/supersearch-builder/",
-          "colour": "blue",
-          "included": true
-        }
-      ]
-    }
-  ]
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Mark Beachill",
+  "url": "https://markbeachill.github.io/",
+  "inLanguage": "en-GB",
+  "author": {
+    "@type": "Person",
+    "name": "Mark Beachill",
+    "url": "https://markbeachill.github.io/",
+    "sameAs": ["https://github.com/markbeachill"]
+  }
 }
 </script>
-<script>
-  (function attachClassicMenuBehaviour(root=document, options = {}){
-  // Search form: submit a normal Google search, or append a Wikipedia site filter.
-  const form = root.querySelector(".spb-searchbar-form, .searchbar-form");
-  if(form){
-    form.addEventListener("submit", function(){
-      const type = form.querySelector('input[name="searchtype"]:checked');
-      const q = form.querySelector('input[name="q"]');
-      if(type && type.value === "wiki" && q){ q.value = q.value + " site:wikipedia.org"; }
-    });
+<style>
+:root{--ink:#22262b;--soft:#555c64;--line:#d9dce0;--link:#1a5fd0;--blue:#2f6fd8;--green:#23803a;--orange:#c23f28;--purple:#852b99}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Segoe UI",Helvetica,Arial,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+a{color:var(--link)}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:baseline;padding-top:18px;padding-bottom:18px}
+.top .name{margin-right:auto;font-size:19px;font-weight:700;color:var(--ink);text-decoration:none}
+.top{border-bottom:1px solid var(--line)}
+.intro{padding:60px 0 52px}
+h1{margin:0;max-width:17em;font-size:clamp(32px,5vw,50px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.intro p{margin:18px 0 0;max-width:38em;font-size:19px;color:var(--soft)}
+.lead{display:grid;grid-template-columns:5fr 6fr;gap:28px 52px;align-items:center;padding:44px 0;border-top:1px solid var(--line)}
+.lead>*{min-width:0}
+.lead h2{margin:0;font-size:30px;line-height:1.2;letter-spacing:-.01em}
+.lead .what{margin:4px 0 0;font-weight:600;color:var(--c)}
+.lead p{margin:14px 0 0}
+.lead img{display:block;width:100%;height:auto;border:1px solid var(--line);border-left:6px solid var(--c)}
+.go{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+.lead .go{margin-top:22px}
+.btn{padding:10px 18px;background:var(--c);color:#fff;font-weight:600;text-decoration:none}
+.btn:hover{background:var(--ink)}
+.orange{--c:var(--orange)}.green{--c:var(--green)}.blue{--c:var(--blue)}.purple{--c:var(--purple)}
+.more{background:#f3f4f5;padding:52px 0 56px}
+.more h2{margin:0 0 26px;font-size:30px;line-height:1.2;letter-spacing:-.01em}
+.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 52px}
+h3{margin:0;padding-left:12px;border-left:6px solid var(--c);font-size:19px;line-height:1.35}
+.more ul{list-style:none;margin:12px 0 0;padding:0}
+.more li{padding:10px 0;border-top:1px solid var(--line)}
+.more li a{font-weight:600}
+.more li span{display:block;color:var(--soft);font-size:16px}
+.all{margin:34px 0 0}
+footer{padding:26px 0 40px;font-size:15px}
+@media(max-width:800px){
+.intro{padding:38px 0 34px}
+.lead,.groups{grid-template-columns:minmax(0,1fr)}
+.lead{padding:32px 0}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="name" href="/">Mark Beachill</a>
+<a href="/repos/">All projects</a>
+<a href="https://github.com/markbeachill">GitHub</a>
+</div></header>
+<main>
+<div class="wrap">
+<div class="intro">
+<h1>Free tools for music, writing and Word</h1>
+<p>I’m Mark Beachill. I make web apps, AI prompt libraries and small utilities, and share them here for anyone to use. These are three good places to start.</p>
+</div>
 
-    // Exported pages autofocus the search box. Builder preview disables this.
-    const q = form.querySelector('input[name="q"]');
-    if(options.focusSearch !== false && q && q.hasAttribute("autofocus")){
-      try{ q.focus(); }catch(err){}
-    }
-  }
+<section class="lead orange">
+<div>
+<h2>ChordMusic</h2>
+<p class="what">For ukulele, baritone ukulele and guitar</p>
+<p>Paste a chord sheet from any website and hear it play. ChordMusic plays along with you, listens while you practise, and prints the song for the gig. There’s no account and no adverts.</p>
+<p class="go"><a class="btn" href="https://markbeachill.github.io/chordmusic/">Try ChordMusic</a> <a href="https://markbeachill.github.io/chordmusic-songs/">Browse the free songbook</a></p>
+</div>
+<img src="/img/chordmusic.webp" width="960" height="600" alt="ChordMusic with The Wild Rover open: words and chords on the left, the finished chord sheet on the right">
+</section>
 
-  // Section headers collapse or expand the link buttons beneath them.
-  // New exports use data-spb-section-header and .spb-btn. The old selectors are
-  // retained here so copied/older menu fragments remain understandable.
-  const headerSelector = '[data-spb-section-header="true"], [data-section-header="true"]';
-  const linkSelector = 'a.spb-btn, a.btn';
-  const headerParaSelector = '.spb-hdr-para, .hdr-para';
-  const containsHeader = el => !!(el && (el.matches?.(headerSelector) || el.querySelector?.(headerSelector)));
-  const isLink = el => !!(el && el.matches?.(linkSelector));
+<section class="lead green">
+<div>
+<h2>AI Personal Tutor Toolkit</h2>
+<p class="what">For students and the people who teach them</p>
+<p>Prompts that turn an AI chat into a writing tutor, not a ghost-writer. You get feedback, explanation and practice on structure, argument and research, and the work stays yours.</p>
+<p class="go"><a class="btn" href="https://markbeachill.github.io/tutorprompts/">Try the tutor</a> <a href="https://github.com/markbeachill/tutorprompts">See it on GitHub</a></p>
+</div>
+<img src="/img/tutorprompts.webp" width="960" height="600" loading="lazy" alt="AI Personal Tutor Toolkit home page, headed Structured writing support, not ghost-writing">
+</section>
 
-  root.querySelectorAll(headerSelector).forEach(function(header){
-    header.addEventListener("click", function(ev){
-      ev.preventDefault();
+<section class="lead blue">
+<div>
+<h2>StyleSweep</h2>
+<p class="what">For Word on Windows, Mac and the web</p>
+<p>Clean up pasted AI answers, converted files and inherited documents. StyleSweep reapplies your styles and keeps the bold, italics, bullets and numbering.</p>
+<p class="go"><a class="btn" href="https://markbeachill.github.io/stylesweep/">Get StyleSweep</a> <a href="https://github.com/markbeachill/stylesweep">See it on GitHub</a></p>
+</div>
+<img src="/img/stylesweep.webp" width="960" height="600" loading="lazy" alt="StyleSweep home page, headed Paste anything into Word. Sweep it clean.">
+</section>
+</div>
 
-      let current = (header.closest(headerParaSelector) || header).nextElementSibling;
-      let shouldHide = false;
-      while(current){
-        if(containsHeader(current)) break;
-        if(isLink(current)){
-          shouldHide = !current.hidden && current.style.display !== "none";
-          break;
-        }
-        current = current.nextElementSibling;
-      }
-
-      current = (header.closest(headerParaSelector) || header).nextElementSibling;
-      while(current){
-        if(containsHeader(current)) break;
-        if(isLink(current)){
-          current.hidden = shouldHide;
-          current.style.display = "";
-        }
-        current = current.nextElementSibling;
-      }
-      header.setAttribute("aria-expanded", String(!shouldHide));
-    });
-  });
-})(document);
-</script>
+<div class="more"><div class="wrap">
+<h2>More projects</h2>
+<div class="groups">
+<section class="green">
+<h3>Writing and study</h3>
+<ul>
+<li><a href="https://markbeachill.github.io/reflectivewriter/">Reflective Report Writing Tutor</a> <span>AI prompts that coach students through reflective reports.</span></li>
+<li><a href="https://markbeachill.github.io/sports-reporter-tools/">Sports Reporter Tools</a> <span>See how a match report, preview or feature works on a reader.</span></li>
+<li><a href="https://markbeachill.github.io/writing-doctor/">Writing Doctor</a> <span>Coaching for professional writing, one check at a time.</span></li>
+</ul>
+</section>
+<section class="blue">
+<h3>Documents and teaching materials</h3>
+<ul>
+<li><a href="https://markbeachill.github.io/ai-chat-to-html/">AI Chat to HTML</a> <span>Turn an AI chat into a self-contained web page.</span></li>
+<li><a href="https://markbeachill.github.io/make-markdown-library/">Make Markdown Library</a> <span>Turn folders and files into one library an AI can read.</span></li>
+<li><a href="https://markbeachill.github.io/markdown-mentor/">Markdown Mentor</a> <span>Draft teaching materials from your sources, then export them.</span></li>
+</ul>
+</section>
+<section class="purple">
+<h3>Web tools</h3>
+<ul>
+<li><a href="https://markbeachill.github.io/start-page-builder/">Personal Start Page Creator</a> <span>Build your own browser start page as a single file.</span></li>
+<li><a href="https://markbeachill.github.io/supersearch-builder/">Super Search Builder</a> <span>Send one search to many research sites and databases.</span></li>
+<li><a href="https://markbeachill.github.io/wordpress-link-preview-plugin/">WordPress Link Preview Plugin</a> <span>Turn a web link into an editable draft post.</span></li>
+</ul>
+</section>
+<section class="orange">
+<h3>Music, podcast and learning</h3>
+<ul>
+<li><a href="https://markbeachill.github.io/ukemusic/">ukemusic</a> <span>The ukulele app that ChordMusic grew from.</span></li>
+<li><a href="https://concreteandclouds.github.io/">Concrete and Clouds</a> <span>A podcast discussing politics and society.</span></li>
+<li><a href="https://markbeachill.github.io/site-learn/">Chequered History Learning</a> <span>An essay writing guide, and videos on editing and referencing.</span></li>
+</ul>
+</section>
+</div>
+<p class="all"><a href="/repos/">See all projects and their GitHub repos</a></p>
+</div></div>
+</main>
+<footer><div class="wrap go">
+<a href="/repos/">All projects</a> <a href="https://github.com/markbeachill">GitHub</a> <a href="/start/">Start page</a>
+</div></footer>
 </body>
 </html>

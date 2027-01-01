@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Home pages of sites that have no sitemap of their own. Sites with one are listed in robots.txt. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://markbeachill.github.io/</loc></url>
+  <url><loc>https://markbeachill.github.io/repos/</loc></url>
+  <url><loc>https://markbeachill.github.io/tutorprompts/</loc></url>
+  <url><loc>https://markbeachill.github.io/reflectivewriter/</loc></url>
+  <url><loc>https://markbeachill.github.io/sports-reporter-tools/</loc></url>
+  <url><loc>https://markbeachill.github.io/writing-doctor/</loc></url>
+  <url><loc>https://markbeachill.github.io/ai-chat-to-html/</loc></url>
+  <url><loc>https://markbeachill.github.io/make-markdown-library/</loc></url>
+  <url><loc>https://markbeachill.github.io/markdown-mentor/</loc></url>
+  <url><loc>https://markbeachill.github.io/stylesweep/</loc></url>
+  <url><loc>https://markbeachill.github.io/start-page-builder/</loc></url>
+  <url><loc>https://markbeachill.github.io/supersearch-builder/</loc></url>
+  <url><loc>https://markbeachill.github.io/wordpress-link-preview-plugin/</loc></url>
+</urlset>

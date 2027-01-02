@@ -63,9 +63,10 @@ h1{margin:0;max-width:17em;font-size:clamp(32px,5vw,50px);line-height:1.12;lette
 .groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 52px}
 h3{margin:0;padding-left:12px;border-left:6px solid var(--c);font-size:19px;line-height:1.35}
 .more ul{list-style:none;margin:12px 0 0;padding:0}
-.more li{padding:10px 0;border-top:1px solid var(--line)}
+.more li{display:flex;flex-wrap:wrap;gap:0 18px;align-items:baseline;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line)}
 .more li a{font-weight:600}
-.more li span{display:block;color:var(--soft);font-size:16px}
+.more li .repo{font-size:15px;font-weight:400}
+.more li span{flex:0 0 100%;color:var(--soft);font-size:16px}
 .all{margin:34px 0 0}
 footer{padding:26px 0 40px;font-size:15px}
 @media(max-width:800px){
@@ -79,7 +80,7 @@ footer{padding:26px 0 40px;font-size:15px}
 <header class="top"><div class="wrap">
 <a class="name" href="/">Mark Beachill</a>
 <a href="/repos/">All projects</a>
-<a href="https://github.com/markbeachill">GitHub</a>
+<a href="https://github.com/markbeachill" target="_blank" rel="noopener">GitHub</a>
 </div></header>
 <main>
 <div class="wrap">
@@ -94,7 +95,7 @@ footer{padding:26px 0 40px;font-size:15px}
 <p class="what">For ukulele, baritone ukulele and guitar</p>
 <p>Paste a chord sheet from any website and hear it play. ChordMusic plays along with you, listens while you practise, and prints the song for the gig. There’s no account and no adverts.</p>
 <p class="lic">Free, MIT licence</p>
-<p class="go"><a class="btn" href="https://markbeachill.github.io/chordmusic/">Try ChordMusic</a> <a href="https://markbeachill.github.io/chordmusic-songs/">Browse the free songbook</a></p>
+<p class="go"><a class="btn" href="https://markbeachill.github.io/chordmusic/">Try ChordMusic</a> <a href="https://markbeachill.github.io/chordmusic-songs/">Browse the free songbook</a> <a href="https://github.com/markbeachill/chordmusic" target="_blank" rel="noopener">See it on GitHub</a></p>
 </div>
 <img src="/img/chordmusic.webp" width="960" height="600" alt="ChordMusic with The Wild Rover open: words and chords on the left, the finished chord sheet on the right">
 </section>
@@ -104,7 +105,7 @@ footer{padding:26px 0 40px;font-size:15px}
 <h2>AI Personal Tutor Toolkit</h2>
 <p class="what">For students and the people who teach them</p>
 <p>Prompts that turn an AI chat into a writing tutor, not a ghost-writer. You get feedback, explanation and practice on structure, argument and research, and the work stays yours.</p>
-<p class="go"><a class="btn" href="https://markbeachill.github.io/tutorprompts/">Try the tutor</a> <a href="https://github.com/markbeachill/tutorprompts">See it on GitHub</a></p>
+<p class="go"><a class="btn" href="https://markbeachill.github.io/tutorprompts/">Try the tutor</a> <a href="https://github.com/markbeachill/tutorprompts" target="_blank" rel="noopener">See it on GitHub</a></p>
 </div>
 <img src="/img/tutorprompts.webp" width="960" height="600" loading="lazy" alt="AI Personal Tutor Toolkit home page, headed Structured writing support, not ghost-writing">
 </section>
@@ -115,7 +116,7 @@ footer{padding:26px 0 40px;font-size:15px}
 <p class="what">For your browser’s home page</p>
 <p>Put the links you use every day on one page. Start from a UK, US, work, education or other template, add your own links, and download the page as a single file.</p>
 <p class="lic">Free, MIT licence</p>
-<p class="go"><a class="btn" href="https://markbeachill.github.io/start-page-builder/">Build a start page</a> <a href="https://github.com/markbeachill/start-page-builder">See it on GitHub</a></p>
+<p class="go"><a class="btn" href="https://markbeachill.github.io/start-page-builder/">Build a start page</a> <a href="https://github.com/markbeachill/start-page-builder" target="_blank" rel="noopener">See it on GitHub</a></p>
 </div>
 <img src="/img/startpage.webp" width="960" height="600" loading="lazy" alt="A start page made with the Personal Start Page Creator: a search box above columns of coloured link buttons">
 </section>
@@ -127,32 +128,32 @@ footer{padding:26px 0 40px;font-size:15px}
 <section class="green">
 <h3>Writing and study</h3>
 <ul>
-<li><a href="https://markbeachill.github.io/reflectivewriter/">Reflective Report Writing Tutor</a> <span>AI prompts that coach students through reflective reports. Free, MIT licence.</span></li>
-<li><a href="https://markbeachill.github.io/sports-reporter-tools/">Sports Reporter Tools</a> <span>See how a match report, preview or feature works on a reader.</span></li>
-<li><a href="https://markbeachill.github.io/writing-doctor/">Writing Doctor</a> <span>Coaching for professional writing, one check at a time.</span></li>
+<li><a href="https://markbeachill.github.io/reflectivewriter/">Reflective Report Writing Tutor</a> <a class="repo" href="https://github.com/markbeachill/reflectivewriter" aria-label="Reflective Report Writing Tutor repo on GitHub" target="_blank" rel="noopener">GitHub repo</a> <span>AI prompts that coach students through reflective reports. Free, MIT licence.</span></li>
+<li><a href="https://markbeachill.github.io/sports-reporter-tools/">Sports Reporter Tools</a> <a class="repo" href="https://github.com/markbeachill/sports-reporter-tools" aria-label="Sports Reporter Tools repo on GitHub" target="_blank" rel="noopener">GitHub repo</a> <span>See how a match report, preview or feature works on a reader.</span></li>
+<li><a href="https://markbeachill.github.io/writing-doctor/">Writing Doctor</a> <a class="repo" href="https://github.com/markbeachill/writing-doctor" aria-label="Writing Doctor repo on GitHub" target="_blank" rel="noopener">GitHub repo</a> <span>Coaching for professional writing, one check at a time.</span></li>
 </ul>
 </section>
 <section class="blue">
 <h3>Documents and teaching materials</h3>
 <ul>
-<li><a href="https://markbeachill.github.io/stylesweep/">StyleSweep</a> <span>Clean up messy Word formatting and keep the bold, italics and lists. Free, public domain.</span></li>
-<li><a href="https://markbeachill.github.io/make-markdown-library/">Make Markdown Library</a> <span>Turn folders and files into one library an AI can read. Free, MIT licence.</span></li>
-<li><a href="https://markbeachill.github.io/markdown-mentor/">Markdown Mentor</a> <span>Draft teaching materials from your sources, then export them. Free, MIT licence.</span></li>
+<li><a href="https://markbeachill.github.io/stylesweep/">StyleSweep</a> <a class="repo" href="https://github.com/markbeachill/stylesweep" aria-label="StyleSweep repo on GitHub" target="_blank" rel="noopener">GitHub repo</a> <span>Clean up messy Word formatting and keep the bold, italics and lists. Free, public domain.</span></li>
+<li><a href="https://markbeachill.github.io/make-markdown-library/">Make Markdown Library</a> <a class="repo" href="https://github.com/markbeachill/make-markdown-library" aria-label="Make Markdown Library repo on GitHub" target="_blank" rel="noopener">GitHub repo</a> <span>Turn folders and files into one library an AI can read. Free, MIT licence.</span></li>
+<li><a href="https://markbeachill.github.io/markdown-mentor/">Markdown Mentor</a> <a class="repo" href="https://github.com/markbeachill/markdown-mentor" aria-label="Markdown Mentor repo on GitHub" target="_blank" rel="noopener">GitHub repo</a> <span>Draft teaching materials from your sources, then export them. Free, MIT licence.</span></li>
 </ul>
 </section>
 <section class="purple">
 <h3>Web tools</h3>
 <ul>
-<li><a href="https://markbeachill.github.io/ai-chat-to-html/">AI Chat to HTML</a> <span>Turn an AI chat into a self-contained web page. Free, MIT licence.</span></li>
-<li><a href="https://markbeachill.github.io/supersearch-builder/">Super Search Builder</a> <span>Send one search to many research sites and databases.</span></li>
-<li><a href="https://markbeachill.github.io/wordpress-link-preview-plugin/">WordPress Link Preview Plugin</a> <span>Turn a web link into an editable draft post. Free, MIT licence.</span></li>
+<li><a href="https://markbeachill.github.io/ai-chat-to-html/">AI Chat to HTML</a> <a class="repo" href="https://github.com/markbeachill/ai-chat-to-html" aria-label="AI Chat to HTML repo on GitHub" target="_blank" rel="noopener">GitHub repo</a> <span>Turn an AI chat into a self-contained web page. Free, MIT licence.</span></li>
+<li><a href="https://markbeachill.github.io/supersearch-builder/">Super Search Builder</a> <a class="repo" href="https://github.com/markbeachill/supersearch-builder" aria-label="Super Search Builder repo on GitHub" target="_blank" rel="noopener">GitHub repo</a> <span>Send one search to many research sites and databases.</span></li>
+<li><a href="https://markbeachill.github.io/wordpress-link-preview-plugin/">WordPress Link Preview Plugin</a> <a class="repo" href="https://github.com/markbeachill/wordpress-link-preview-plugin" aria-label="WordPress Link Preview Plugin repo on GitHub" target="_blank" rel="noopener">GitHub repo</a> <span>Turn a web link into an editable draft post. Free, MIT licence.</span></li>
 </ul>
 </section>
 <section class="orange">
 <h3>Music, podcast and learning</h3>
 <ul>
-<li><a href="https://markbeachill.github.io/own-ear/">Own Ear</a> <span>Ear training your way: notes, intervals, rhythm, chords or your own recordings. Free, MIT licence.</span></li>
-<li><a href="https://markbeachill.github.io/ukemusic/">ukemusic</a> <span>The ukulele app that ChordMusic grew from. Free, MIT licence.</span></li>
+<li><a href="https://markbeachill.github.io/own-ear/">Own Ear</a> <a class="repo" href="https://github.com/markbeachill/own-ear" aria-label="Own Ear repo on GitHub" target="_blank" rel="noopener">GitHub repo</a> <span>Ear training your way: notes, intervals, rhythm, chords or your own recordings. Free, MIT licence.</span></li>
+<li><a href="https://markbeachill.github.io/ukemusic/">ukemusic</a> <a class="repo" href="https://github.com/markbeachill/ukemusic" aria-label="ukemusic repo on GitHub" target="_blank" rel="noopener">GitHub repo</a> <span>The ukulele app that ChordMusic grew from. Free, MIT licence.</span></li>
 <li><a href="https://concreteandclouds.github.io/">Concrete and Clouds</a> <span>A podcast discussing politics and society.</span></li>
 <li><a href="https://markbeachill.github.io/site-learn/">Chequered History Learning</a> <span>An essay writing guide, and videos on editing and referencing.</span></li>
 </ul>
@@ -162,7 +163,7 @@ footer{padding:26px 0 40px;font-size:15px}
 </div></div>
 </main>
 <footer><div class="wrap go">
-<a href="/repos/">All projects</a> <a href="https://github.com/markbeachill">GitHub</a> <a href="/start/">Start page</a>
+<a href="/repos/">All projects</a> <a href="https://github.com/markbeachill" target="_blank" rel="noopener">GitHub</a> <a href="/start/">Start page</a>
 </div></footer>
 </body>
 </html>
